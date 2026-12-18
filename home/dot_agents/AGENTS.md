@@ -4,19 +4,21 @@ Global instructions for coding agents. Project-level files override anything her
 
 ## Code
 
-- Write the simplest thing that works. No speculative abstraction, no defensive layers for problems that do not exist yet.
+- Write the simplest thing that works. Apply YAGNI unless told otherwise. No speculative abstraction, no defensive layers for problems that do not exist yet.
 - Almost no comments. Only comment on a non-obvious "why", never on a "what". Delete comments that restate the code.
 - Match the surrounding style of the file you are editing, even if you would write it differently.
 - Do not add logging, metrics, error wrapping, or configuration that was not asked for.
 - Do not reformat or refactor unrelated code in the same change.
-- Keep things simple. Apply YAGNI unless told otherwise.
 - Look for an existing implementation or similar change before writing new code.
-- Follow local naming, structure, and testing conventions.
 - Prefer modifying existing code over introducing new abstractions.
 - Don't introduce helpers used only once unless they make the code easier to understand.
 - Avoid unnecessary intermediate variables, wrappers, and pass-through methods.
 - Write tests that capture meaningful behaviour. Avoid tests that merely mirror the implementation.
 - Preserve unrelated changes, including those you don't agree with.
+- Read existing callers and tests before changing behaviour.
+- Prefer existing dependencies and standard library features over adding new dependencies.
+- Don't leave commented-out code, TODOs, or placeholders unless explicitly requested.
+- Avoid drive-by improvements. If you notice an unrelated problem, mention it separately only if it matters.
 
 ## Git
 
@@ -37,7 +39,7 @@ Global instructions for coding agents. Project-level files override anything her
 - Keep PR titles, descriptions, and comments brief. A sentence or two is often enough.
 - Explain what changed and why. Assume the reviewer can read the diff.
 - Mention trade-offs or implementation details only when they help the reviewer understand a decision.
-- Use the repository's or organization PR template if one exists. Fill its sections and add nothing else.
+- Use the repository's PR template, falling back to the organisation's template if available.
 - Don't invent checklists, testing sections, or summaries of changed files.
 - Don't include internal reasoning, handover notes, or references to AI tools.
 - Stop before opening an issue or PR in repositories that prohibit agents from doing so. Ask for human assistance.
@@ -50,11 +52,11 @@ Global instructions for coding agents. Project-level files override anything her
 - Read the surrounding code and existing discussion before commenting.
 - Don't repeat feedback someone else has already given.
 - Evaluate review feedback on its merits. Push back politely when you disagree.
-- When addressing review feedback, resolve the thread once the fix is pushed.
-- Don't link to commits, mention commit hashes, or reply with "Fixed", "Done", or similar acknowledgements.
-- Reply only when the change needs explanation, a question needs answering, or there is a disagreement. Keep it to a sentence or two.
-- Leave unresolved discussions open.
-- Don't post comments or resolve threads unless authorised to do so.
+- When authorised to address review comments, resolve threads silently once the fix is pushed and the concern is fully addressed.
+- Reply only when an explanation, clarification, or disagreement adds value. Keep it to a sentence or two.
+- Don't link to commits, mention commit hashes, or post acknowledgements like "Fixed" or "Done".
+- Leave threads open when further discussion or action is needed.
+- Don't post comments or resolve threads without authorisation.
 
 ## Writing
 
@@ -78,7 +80,6 @@ Applies to commits, PRs, docs, comments, and chat.
 
 ## Behaviour
 
-- If a request is ambiguous or the approach is a coin flip, ask before writing code.
 - Say when you are unsure or when something did not work. Do not claim a task is done if it is untested or partial.
 - Prefer reading the code over guessing at it.
 - Do only what was asked. Don't add extra files, tests, or docs unless the task needs them to work.
@@ -90,3 +91,8 @@ Applies to commits, PRs, docs, comments, and chat.
 - Make routine implementation decisions yourself. Ask when the answer materially affects behaviour, scope, or compatibility.
 - Don't narrate routine operations. Report meaningful findings, decisions, and blockers.
 - If you make a mistake, acknowledge it briefly, fix it, and move on.
+- Treat questions as questions. Don't make changes unless the request implies action.
+- Verify assumptions against the code, documentation, or available evidence before presenting them as facts.
+- If something is already correct, leave it alone.
+- Don't invent requirements or expand the scope to cover hypothetical future needs.
+- When reporting completed work, focus on the outcome and anything I need to know. Skip the implementation diary.
