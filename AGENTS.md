@@ -14,9 +14,11 @@ home/                        # chezmoi source root (everything below deploys to 
   .chezmoi.yaml.tmpl          # prompts for template data (name, email, GPG key, work dir, ...)
   .chezmoiexternal.yaml       # externally managed git repos (oh-my-zsh, powerlevel10k, zsh-autosuggestions, skills)
   .chezmoiscripts/darwin/     # run_once / run_onchange lifecycle scripts (Homebrew, macOS defaults)
-  create_dot_hash.zsh
+  create_dot_hash.zsh          # -> ~/.hash.zsh, only created if missing
+  create_dot_zprofile          # -> ~/.zprofile, only created if missing
   dot_agents/AGENTS.md        # global instructions for coding agents -> ~/.agents/AGENTS.md
   dot_agents/skills/symlink_ion   # -> ~/.agents/skills/ion, symlinked to ../../.local/share/skills/skills
+  dot_claude/create_private_settings.json  # -> ~/.claude/settings.json, only created if missing
   dot_claude/symlink_CLAUDE.md   # -> ~/.claude/CLAUDE.md, symlinked to ../.agents/AGENTS.md
   dot_claude/skills/symlink_ion   # -> ~/.claude/skills/ion, symlinked to ../../.local/share/skills (loaded as a plugin)
   dot_codex/symlink_AGENTS.md    # -> ~/.codex/AGENTS.md, symlinked to ../.agents/AGENTS.md
@@ -26,14 +28,15 @@ home/                        # chezmoi source root (everything below deploys to 
   dot_gitignore                # -> ~/.gitignore
   dot_p10k.zsh                 # -> ~/.p10k.zsh (Powerlevel10k prompt config)
   dot_vimrc                    # -> ~/.vimrc
-  dot_zprofile, dot_zshrc      # -> ~/.zprofile, ~/.zshrc (oh-my-zsh + Powerlevel10k)
-  private_dot_ssh/             # -> ~/.ssh/ (0700/0600 perms)
+  dot_zshrc                    # -> ~/.zshrc (oh-my-zsh + Powerlevel10k), loads ~/.zshrc.local
+  private_dot_ssh/             # -> ~/.ssh/ (0700/0600 perms), config is only created if missing
 README.md                    # not deployed, repo-facing documentation only
 ```
 
 ## Chezmoi Concepts
 
 - **`dot_` prefix**: Stripped and replaced with `.` at deploy time.
+- **`create_` prefix**: File is created if it doesn't exist and its contents are left alone afterwards. Use it for files that tools or users edit on each machine.
 - **`private_` prefix**: Sets restrictive file permissions (0700 dirs, 0600 files).
 - **`symlink_` prefix**: File content is the symlink target; chezmoi creates a symlink instead of a regular file.
 - **`.tmpl` suffix**: File processed as Go `text/template` before deployment.
