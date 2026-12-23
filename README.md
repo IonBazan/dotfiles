@@ -59,7 +59,8 @@ instructions for coding agents (code style, git, and writing conventions).
 share the same instructions.
 
 Skills live in a separate [skills](https://github.com/IonBazan/skills) repository, cloned to `~/.local/share/skills`.
-Its `skills/` directory is symlinked to `~/.agents/skills`.
+It's linked to `~/.agents/skills` for Codex and Gemini, and to `~/.claude/skills/ionbazan` for Claude Code, which loads it
+as a plugin. New skills are picked up without changing this repo.
 
 The [`AGENTS.md`](AGENTS.md) at the repo root is separate: it only describes this repo for agents working
 on it directly, and lives outside the `home/` source root, so it is never deployed or synced to any machine.
