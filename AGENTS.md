@@ -12,10 +12,11 @@
 .editorconfig                # repo-wide editor settings
 home/                        # chezmoi source root (everything below deploys to $HOME)
   .chezmoi.yaml.tmpl          # prompts for template data (name, email, GPG key, work dir, ...)
-  .chezmoiexternal.yaml       # externally managed git repos (oh-my-zsh, powerlevel10k, zsh-autosuggestions)
+  .chezmoiexternal.yaml       # externally managed git repos (oh-my-zsh, powerlevel10k, zsh-autosuggestions, skills)
   .chezmoiscripts/darwin/     # run_once / run_onchange lifecycle scripts (Homebrew, macOS defaults)
   create_dot_hash.zsh
   dot_agents/AGENTS.md        # global instructions for coding agents -> ~/.agents/AGENTS.md
+  dot_agents/symlink_skills   # -> ~/.agents/skills, symlinked to ../.local/share/skills/skills
   dot_claude/symlink_CLAUDE.md   # -> ~/.claude/CLAUDE.md, symlinked to ../.agents/AGENTS.md
   dot_codex/symlink_AGENTS.md    # -> ~/.codex/AGENTS.md, symlinked to ../.agents/AGENTS.md
   dot_gemini/symlink_GEMINI.md   # -> ~/.gemini/GEMINI.md, symlinked to ../.agents/AGENTS.md

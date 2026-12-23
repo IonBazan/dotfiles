@@ -58,5 +58,8 @@ instructions for coding agents (code style, git, and writing conventions).
 `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, and `~/.gemini/GEMINI.md` are symlinked to it, so all three tools
 share the same instructions.
 
+Skills live in a separate [skills](https://github.com/IonBazan/skills) repository, cloned to `~/.local/share/skills`.
+Its `skills/` directory is symlinked to `~/.agents/skills`.
+
 The [`AGENTS.md`](AGENTS.md) at the repo root is separate: it only describes this repo for agents working
 on it directly, and lives outside the `home/` source root, so it is never deployed or synced to any machine.

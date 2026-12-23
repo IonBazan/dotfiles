@@ -12,3 +12,8 @@
   type: git-repo
   url: https://github.com/zsh-users/zsh-autosuggestions
   refreshPeriod: 168h
+
+".local/share/skills":
+  type: git-repo
+  url: https://github.com/IonBazan/skills.git
+  refreshPeriod: 24h
