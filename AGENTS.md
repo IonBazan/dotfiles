@@ -8,7 +8,6 @@
 
 ```
 .chezmoiroot                # points chezmoi at "home" as the source root
-.chezmoiignore              # excludes README.md from deployment
 .editorconfig                # repo-wide editor settings
 home/                        # chezmoi source root (everything below deploys to $HOME)
   .chezmoi.yaml.tmpl          # prompts for template data (name, email, GPG key, work dir, ...)

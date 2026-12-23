@@ -17,7 +17,3 @@ Host *
     # Keep the connection temporarily open by sending a data every few minutes.
     ServerAliveCountMax 6
     ServerAliveInterval 300
-
-    # Disable client-side roaming support for security reasons.
-    UseRoaming no
-
