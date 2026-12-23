@@ -60,8 +60,8 @@ instead of the personal one
 
 ### Shell settings
 
-`~/.zshrc` is the same on every machine. Put anything specific to one machine, such as nvm, SDKMAN or lines added by
-installers, in `~/.zshrc.local`. It's loaded last and isn't managed by chezmoi.
+`~/.zshrc` is the same on every machine. Put anything specific to one machine, such as lines added by installers,
+in `~/.zshrc.local`. It's loaded last and isn't managed by chezmoi.
 
 `~/.zprofile`, `~/.hash.zsh`, `~/.ssh/config` and `~/.claude/settings.json` are only created when missing. You can edit them
 freely, but later changes in this repo have to be copied over by hand.
