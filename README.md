@@ -59,8 +59,17 @@ instructions for coding agents (code style, git, and writing conventions).
 share the same instructions.
 
 Skills live in a separate [skills](https://github.com/IonBazan/skills) repository, cloned to `~/.local/share/skills`.
-It's linked to `~/.agents/skills` for Codex and Gemini, and to `~/.claude/skills/ionbazan` for Claude Code, which loads it
-as a plugin. New skills are picked up without changing this repo.
+It's linked for each agent, so new skills are picked up without changing this repo:
+
+- `~/.claude/skills/ionbazan` for Claude Code, which loads it as a plugin
+- `~/.agents/skills/ionbazan` for Codex
+- `~/.gemini/skills` for Gemini, which doesn't look into nested directories
+
+For Claude Code and Codex, only the `ionbazan` link is managed. Skills from other sources can be installed next to it, for
+example with `npx skills add <repo> -g`. They stay out of the skills repository and `chezmoi apply` leaves them alone.
+
+`~/.gemini/skills` is linked as a whole, so anything installed there ends up in the skills repository. Use `~/.agents/skills`
+for other skills instead, Gemini reads it too.
 
 The [`AGENTS.md`](AGENTS.md) at the repo root is separate: it only describes this repo for agents working
 on it directly, and lives outside the `home/` source root, so it is never deployed or synced to any machine.
