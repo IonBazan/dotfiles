@@ -25,7 +25,11 @@ In that case install `git-delta` yourself, Git uses it to show diffs.
 
 You will be asked some questions in order to customize your installation. Hit <kbd>Enter</kbd> for default value.
 
-Run `p10k configure` to install missing terminal fonts.
+Install the font used by the prompt and select `MesloLGS NF` in your terminal:
+
+```shell
+brew install --cask font-meslo-for-powerlevel10k
+```
 
 ## Content
 
