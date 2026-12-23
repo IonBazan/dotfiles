@@ -1,14 +1,14 @@
 {{- /* The following variables are only available within this file */ -}}
 
-{{- $personalName := promptString "Full name" "Ion Bazan" -}}
-{{- $personalEmail := promptString "Personal email" "ion.bazan@gmail.com" -}}
-{{- $gpg_keyid := promptString "PGP key ID" "4329A5BD3E3279333E31953F94950B1619EEC864" -}}
-{{- $github_user := promptString "GitHub username" "IonBazan" -}}
+{{- $personalName := promptStringOnce . "personal_name" "Full name" "Ion Bazan" -}}
+{{- $personalEmail := promptStringOnce . "personal_email" "Personal email" "ion.bazan@gmail.com" -}}
+{{- $gpg_keyid := promptStringOnce . "gpg_keyid" "PGP key ID" "4329A5BD3E3279333E31953F94950B1619EEC864" -}}
+{{- $github_user := promptStringOnce . "github_user" "GitHub username" "IonBazan" -}}
 
-{{- $workName := promptString "Work Full name" "Ion Bazan" -}}
-{{- $workEmail := promptString "Work email" "ion.bazan@wise.com" -}}
-{{- $workDir := promptString "Work directory" "wise" -}}
-{{- $work_gpg_keyid := promptString "Work PGP key ID" $gpg_keyid -}}
+{{- $workName := promptStringOnce . "work_name" "Work Full name" "Ion Bazan" -}}
+{{- $workEmail := promptStringOnce . "work_email" "Work email" "ion.bazan@wise.com" -}}
+{{- $workDir := promptStringOnce . "work_dir" "Work directory" "wise" -}}
+{{- $work_gpg_keyid := promptStringOnce . "work_gpg_keyid" "Work PGP key ID" $gpg_keyid -}}
 
 data:
   personal_name: "{{ $personalName }}"
