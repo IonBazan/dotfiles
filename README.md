@@ -51,6 +51,11 @@ uses personal email by default
 instead of the personal one
 - `~/.gitignore` - global git ignore file - applies to all repositories and includes system and IDE files
 
+### Shell settings
+
+`~/.zshrc` is the same on every machine. Put anything specific to one machine, such as nvm, SDKMAN or lines added by
+installers, in `~/.zshrc.local`. It's loaded last and isn't managed by chezmoi.
+
 ### AI agent settings
 
 [`home/dot_agents/AGENTS.md`](home/dot_agents/AGENTS.md) is deployed to `~/.agents/AGENTS.md` and holds global
