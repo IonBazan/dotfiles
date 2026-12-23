@@ -38,6 +38,7 @@ echo '💻  Configuring Apple Dock'
 
 for dockItemLabel in \
   Launchpad \
+  Apps \
   Safari \
   Mail \
   FaceTime \
@@ -55,11 +56,8 @@ for dockItemLabel in \
   Numbers \
   Keynote \
   Pages \
-  "App Store" \
-  "System Preferences" ; do
+  "App Store" ; do
   dockutil --find "$dockItemLabel" >/dev/null && dockutil --no-restart --remove "$dockItemLabel"
 done
 
 killall Dock
-
-launchctl unload -w /System/Library/LaunchAgents/com.apple.notificationcenterui.plist 2> /dev/null
