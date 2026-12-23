@@ -21,6 +21,8 @@ While they are quite helpful, you might choose to opt out using:
 chezmoi init --apply IonBazan -x scripts
 ```
 
+In that case install `git-delta` yourself, Git uses it to show diffs.
+
 You will be asked some questions in order to customize your installation. Hit <kbd>Enter</kbd> for default value.
 
 Run `p10k configure` to install missing terminal fonts.
