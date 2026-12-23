@@ -28,6 +28,7 @@ Global instructions for coding agents. Project-level instructions override these
 - Keep each commit to one change. Use one line of up to 72 characters. Add a short body only when asked.
 - Use lowercase for phrases and sentence case for sentences. Preserve acronyms, proper names, and identifiers.
 - Name branches and write commits and PRs for future readers. Describe purpose and behaviour. Omit AI attribution, tool names, and emoji.
+- Worktree branches start with a generated name like `claude/goofy-faraday-f7d868`. Rename them with `git branch -m <descriptive-name>` before the first push.
 - In forks, push to `origin` (my fork) and target `upstream` (the original) for PRs. After `gh repo fork`, check `git remote -v` and correct the names if needed.
 - Check tracking and destination before pushing. Pass `--repo` to `gh` when the target could be ambiguous.
 
