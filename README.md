@@ -49,6 +49,7 @@ There are following git config files created:
 uses personal email by default
 - `~/.gitconfig_work` - only applied for git repositories located in `~/work/$work_dir/` directory - uses work email
 instead of the personal one
+- `~/.gitconfig.local` - optional machine-specific settings, loaded last and not managed by chezmoi
 - `~/.gitignore` - global git ignore file - applies to all repositories and includes system and IDE files
 
 ### Shell settings
