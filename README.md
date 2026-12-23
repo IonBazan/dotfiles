@@ -61,11 +61,11 @@ share the same instructions.
 Skills live in a separate [skills](https://github.com/IonBazan/skills) repository, cloned to `~/.local/share/skills`.
 It's linked for each agent, so new skills are picked up without changing this repo:
 
-- `~/.claude/skills/ionbazan` for Claude Code, which loads it as a plugin
-- `~/.agents/skills/ionbazan` for Codex
+- `~/.claude/skills/ion` for Claude Code, which loads it as a plugin
+- `~/.agents/skills/ion` for Codex
 - `~/.gemini/skills` for Gemini, which doesn't look into nested directories
 
-For Claude Code and Codex, only the `ionbazan` link is managed. Skills from other sources can be installed next to it, for
+For Claude Code and Codex, only the `ion` link is managed. Skills from other sources can be installed next to it, for
 example with `npx skills add <repo> -g`. They stay out of the skills repository and `chezmoi apply` leaves them alone.
 
 `~/.gemini/skills` is linked as a whole, so anything installed there ends up in the skills repository. Use `~/.agents/skills`

@@ -16,9 +16,9 @@ home/                        # chezmoi source root (everything below deploys to 
   .chezmoiscripts/darwin/     # run_once / run_onchange lifecycle scripts (Homebrew, macOS defaults)
   create_dot_hash.zsh
   dot_agents/AGENTS.md        # global instructions for coding agents -> ~/.agents/AGENTS.md
-  dot_agents/skills/symlink_ionbazan   # -> ~/.agents/skills/ionbazan, symlinked to ../../.local/share/skills/skills
+  dot_agents/skills/symlink_ion   # -> ~/.agents/skills/ion, symlinked to ../../.local/share/skills/skills
   dot_claude/symlink_CLAUDE.md   # -> ~/.claude/CLAUDE.md, symlinked to ../.agents/AGENTS.md
-  dot_claude/skills/symlink_ionbazan   # -> ~/.claude/skills/ionbazan, symlinked to ../../.local/share/skills (loaded as a plugin)
+  dot_claude/skills/symlink_ion   # -> ~/.claude/skills/ion, symlinked to ../../.local/share/skills (loaded as a plugin)
   dot_codex/symlink_AGENTS.md    # -> ~/.codex/AGENTS.md, symlinked to ../.agents/AGENTS.md
   dot_gemini/symlink_GEMINI.md   # -> ~/.gemini/GEMINI.md, symlinked to ../.agents/AGENTS.md
   dot_gemini/symlink_skills      # -> ~/.gemini/skills, symlinked to ../.local/share/skills/skills
